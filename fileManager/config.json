@@ -1,0 +1,26 @@
+{
+  "routing": {
+    "min_text_length": 50,
+    "min_text_confidence": 0.7,
+    "image_quality_threshold": 0.3,
+    "prefer_scanned_text": true
+  },
+  "ocr": {
+    "enable_paddleocr": true,
+    "enable_table_recognition": true,
+    "enable_table_extraction": true,
+    "confidence_threshold": 60.0,
+    "fallback_engines": ["tesseract"],
+    "table_detection_confidence": 0.6,
+    "table_processing_timeout": 15,
+    "min_horizontal_lines": 2,
+    "min_vertical_lines": 2,
+    "min_intersections": 0,
+    "use_textline_orientation": true,
+    "lang": "en",
+    "timeout": 60,
+    "use_gpu": true,
+    "gpu_mem": 8000,
+    "gpu_device_id": 0
+  }
+}
